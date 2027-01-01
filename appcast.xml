@@ -4,14 +4,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Muvra</title>
     <item>
-      <title>Muvra 0.5.0</title>
-      <sparkle:version>50</sparkle:version>
-      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <title>Muvra 0.6.0</title>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/noahyao1024/homebrew-muvra/releases/download/v0.5.0/Muvra-0.5.0.dmg" length="14980033" type="application/octet-stream" sparkle:edSignature="2a+7RZH74LXEFxndoRUS2qG1KzszyG3FTFG+vI1EqFedlwIQ6FUL6lsh78Gc5GV8vUrYhJyqd7hHK/PYJbCoAA=="></enclosure>
+      <enclosure url="https://github.com/noahyao1024/homebrew-muvra/releases/download/v0.6.0/Muvra-0.6.0.dmg" length="15062001" type="application/octet-stream" sparkle:edSignature="eapPytzKYHT6dfYmEPk5AeioSuSXO0w/9rsXgvyf8zHlShiu7mej0eSB7Aq/CcoFfes5SF6DRAUXZOf7X9NiAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Eixt/PZmpO9fP20Z83Wnqj+3dZDiWLicrwXaXKWmkowTp9uSwQSnfkD8dpkxvzte0L52kwyvT62FDqGlnACpBQ==
+edSignature: 9MdJae6B4E3QMv2Hd9dIJ63Rdb8KrgY6Z4vvA7vuUUWDNSBKkjQIezuqiH5axpgiNid7kh5A+bI8xzJEDnW3DA==
 length: 960
 -->
