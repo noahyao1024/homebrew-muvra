@@ -1,6 +1,6 @@
 cask "muvra" do
-  version "0.6.0"
-  sha256 "6901f7855d17cf1fdf84b1e1306bbedf1db4bf640cab7c63cd7465594ac34e67"
+  version "0.6.1"
+  sha256 "aa2e234149b538f4739e137ba3399faf5214ada804ccfd3fd4dd3747f2485436"
 
   url "https://github.com/noahyao1024/homebrew-muvra/releases/download/v#{version}/Muvra-#{version}.dmg"
   name "Muvra"
